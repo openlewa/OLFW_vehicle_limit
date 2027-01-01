@@ -13,4 +13,4 @@ url ''
 
 
 -- Files & scripts
-client_script 'vehicle_limit.lua'
+server_script 'vehicle_limit.lua'
