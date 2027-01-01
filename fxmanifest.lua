@@ -1,7 +1,8 @@
 
 -- Manifest data
-fx_version 'bodacious'
+fx_version 'cerulean'
 games {'gta5'}
+lua54 'yes'
 
 -- Resource stuff
 name 'vehicle_limit'
